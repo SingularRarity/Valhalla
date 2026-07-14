@@ -1,4 +1,335 @@
-superpowers
-.env
-node_modules
+# OS generated files #
+######################
 .DS_Store
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Logs #
+########
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.lerna-debug.log*
+.debug
+.nyc_output
+coverage/
+.lcov*
+*.seed
+*.csv
+*.dat
+*.ico
+*.sqlite
+*.db
+*.jbk
+*.bck
+*.list
+*.bak
+*.tmp
+*.temp
+*.swp
+*~
+.*.swp
+
+# Dependencies #######
+node_modules/
+bower_components/
+vendor/bundle/
+vendor/
+.python-packages/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.bundle/
+.terraform/
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs ####
+/dist
+/build
+/out
+/target/
+/bin/
+/obj/
+/.next/
+/.nuxt/
+/.output/
+/.webpack/
+/.vercel/
+/.svelte-kit/
+/.sapper/
+/__sapper__/
+/.cache/
+/.parcel-cache
+/.cache-loader
+/.stylelintcache
+/.eslintcache
+/.jest
+/.temp
+
+# Miscellaneous ###
+.env*
+! .env.example
+! .env.local
+! .env.*.local
+*.gz
+*.bz2
+*.zip
+*.tar
+*.tar.gz
+*.xz
+*.7z
+*.rar
+*.log
+*.sql
+*.sqlite3
+*.bak
+*.swp
+*~
+.*.swp
+.*#
+.#*
+
+# Package files #
+#################
+*.tar.gz
+*.exe
+*.exe
+*.msi
+*.7z
+*.dmg
+*.iso
+*.crx
+*.xpi
+*.sxw
+*.rpm
+*.deb
+*.pkg
+*.app
+
+# Editor directories and files #
+################################
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.sublime-session
+*.sublime-modesp
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+*.njsproj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# macOS #
+########*
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows #
+########*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Dthumbs.db
+Diskfull.txt
+$RECYCLE.BIN/
+Windows/Image Library Details.lnk
+Metadata/IndexerState.dat
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$
+
+# JetBrains #
+#############
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Node #
+########
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+
+# Python #
+#########
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# SpaCy
+# model data
+# To avoid storing too much data in git, use the `--no-binary` option when installing via pip
+# or add specific paths to your .gitignore
+# https://spacy.io/usage
+# Example: en_core_web_sm
+# !(en_core_web_sm)/
+
+# SQLAlchemy
+# alembic/
+# alembic.ini
+
+# Scalar Vector Graphics
+*.svg
+
+# Web assets
+# etc.
+
+# Bundler #
+##########
+.bundle/
+
+# Json/Webpack #
+################
+.webpack
+
+# Other #
+#########
+*.sql
+*.sqlite
+*.sqlite3
+
+# Environments
+.env
+.env.*
+!.env.example
+!.env.local
+!.env.*.local
+
+# Misc
+*.backup
+*.back
+*.bk
+~
+*.tmp
+*.temp
+*.OBJECT
+*.op
+*.Backup
+._*
+
+# End of .gitignore
