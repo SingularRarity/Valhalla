@@ -78,6 +78,7 @@ venv.bak/
 /__sapper__/
 /.cache/
 /.parcel-cache
+/.parcel-cache
 /.cache-loader
 /.stylelintcache
 /.eslintcache
@@ -333,3 +334,7 @@ venv.bak/
 ._*
 
 # End of .gitignore
+# Local only files
+learning-lab-instagram-bot.md
+docs/superpowers/
+docs/superpowers
